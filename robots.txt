@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chiro784.github.io/site-sipo/sitemap.xml
