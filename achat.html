@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acheter la gourde Sipo</title>
+  <meta name="description" content="Acheter la gourde Sipo : 29 €, livraison offerte dès 40 €. Projet scolaire.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="index.html"><img src="images/Sipo_logo.png" alt="Sipo, retour à l’accueil" width="160" height="48"></a>
+    <ul class="nav-links">
+      <li><a href="index.html#produit">Produit</a></li>
+      <li><a href="index.html#prix">Prix</a></li>
+      <li><a href="index.html#distribution">Distribution</a></li>
+      <li><a href="achat.html" aria-current="page">Acheter</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="buy section--gray" aria-labelledby="titre-achat">
+    <div class="inner buy-grid">
+      <figure class="visual-card buy-media">
+        <img src="images/Sipo_produit.png" alt="Gourde Sipo en acier inox 500 mL, avec sa bague lumineuse et l’appli de suivi." width="1600" height="1000">
+      </figure>
+
+      <div class="buy-info">
+        <p class="eyebrow">Gourde connectée · 500 mL</p>
+        <h1 id="titre-achat">Sipo, la gourde qui te rappelle de boire.</h1>
+        <p class="buy-price"><span>29 €</span> <small>l’unité</small></p>
+        <p class="muted">Acier inox, bague lumineuse, appli gratuite, garantie 2 ans.</p>
+
+        <div class="field">
+          <span class="field-label" id="label-qty">Quantité</span>
+          <div class="stepper" role="group" aria-labelledby="label-qty">
+            <button type="button" id="moins" aria-label="Retirer une gourde">−</button>
+            <output id="qty" aria-live="polite">1</output>
+            <button type="button" id="plus" aria-label="Ajouter une gourde">+</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="promo">Code promo</label>
+          <div class="promo">
+            <input id="promo" type="text" autocomplete="off" placeholder="Ex. : SIPO20">
+            <button type="button" id="appliquer" class="btn btn--secondary">Appliquer</button>
+          </div>
+          <p class="note" id="promo-msg" aria-live="polite"></p>
+        </div>
+
+        <table class="table summary">
+          <caption class="sr-only">Récapitulatif de la commande</caption>
+          <tbody>
+            <tr><th scope="row">Sous-total</th><td class="num" id="sous-total"></td></tr>
+            <tr id="ligne-remise" hidden><th scope="row">Réduction SIPO20 (−20 %)</th><td class="num" id="remise"></td></tr>
+            <tr><th scope="row">Livraison en France</th><td class="num" id="livraison"></td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th scope="row">Total</th><td class="num" id="total"></td></tr>
+          </tfoot>
+        </table>
+
+        <button type="button" id="acheter" class="btn btn--primary btn--block">Acheter</button>
+        <p class="notice" id="confirmation" role="status"></p>
+
+        <ul class="facts">
+          <li>Livraison en France : 4,90 €, offerte dès 40 €.</li>
+          <li>Paiement par carte ou PayPal.</li>
+          <li>Stock : 200 gourdes au lancement.</li>
+        </ul>
+        <p class="note">Aucune commande n’est envoyée et aucun paiement n’est demandé.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p><strong>Sipo</strong>, projet scolaire.</p>
+    <p>Noé, Maël et Mathis</p>
+    <p><a href="index.html">Retour à l’accueil</a></p>
+  </div>
+</footer>
+
+<script src="js/achat.js"></script>
+</body>
+</html>
